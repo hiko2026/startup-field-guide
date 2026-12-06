@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>開業するときの手続き一覧</title><meta name="description" content="個人事業と法人の開業手続きを、順番・期限・公式様式から確認します。">
+<link rel="icon" href="assets/startup-checklist-logo.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="city-theme.css?v=11"><link rel="stylesheet" href="location-picker.css"><script src="location-data.js" defer></script><script src="location-picker.js?v=16" defer></script><script src="industry-data.js?v=17" defer></script><script src="industry-rules.js?v=17" defer></script><script src="industry-picker.js?v=15" defer></script><script src="app.js?v=17" defer></script>
+<script src="operator.js" defer></script>
+<link rel="stylesheet" href="industry-picker.css">
+</head>
+<body class="city-theme city-front">
+<a class="skip" href="#conditions">条件入力へ進む</a>
+<header class="city-bar show-screen"><div class="frame city-bar-inner">
+<a class="city-brand" href="./" aria-label="創業準備ノート ホーム"><img src="assets/startup-checklist-logo.svg" width="40" height="40" alt=""><span><strong>創業準備ノート</strong><small>STARTUP FIELD GUIDE</small></span></a>
+<nav class="site-menu show-screen" aria-label="メインメニュー">
+<a href="#conditions" aria-current="page"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 6-5 6 5v6H2zM6 14v-4h4v4"/></svg>開業の手順</a>
+<a href="forms.html"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2h6l3 3v9H4zM10 2v4h3M6 9h5m-5 2h5"/></svg>公式様式集</a>
+<a href="references.html">参考資料</a>
+<a href="updates.html"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4v4l2 2"/></svg>更新履歴</a>
+<a href="guide.html">使い方</a>
+<a href="terms.html">利用規約</a>
+</nav><nav class="city-language show-screen" aria-label="表示言語"><span aria-current="true">日本語</span><a href="en/" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main class="frame">
+<header class="paper-title"><p class="eyebrow">創業準備ノート</p><h1>開業するときの手続き一覧</h1><p class="lead">まず何をし、いつまでに提出するか。開業前から最初の申告まで、順番に整理します。</p></header>
+<div class="city-intro">
+<div class="city-hero city-hero-ja show-screen"><div class="city-hero-copy">
+<p class="city-kicker"><span class="beta-badge">ベータ版</span>はじめての個人事業・法人設立に</p>
+<h1><span>開業するときの</span><strong>手続き一覧</strong></h1>
+<p class="city-subtitle">わたしに必要な手続きがひと目でわかる。</p><p class="city-description">いつ、何を、どこへ。開業前から最初の申告まで、順番に整理します。</p>
+<a class="city-start" href="#conditions">開業条件を選ぶ <span aria-hidden="true">›</span></a>
+</div><img class="city-illustration" src="assets/startup-city.svg" width="540" height="420" alt=""></div>
+<div class="city-condition-area">
+<aside class="update-banner show-screen" aria-label="重要な制度変更"><strong>個人事業の開業届：2026年以後に開業した方は提出期限が変更</strong><a href="#updates">変更前と変更後を見る</a></aside>
+<section class="conditions" id="conditions" aria-labelledby="conditions-title">
+<p class="eyebrow">01　条件を選ぶ</p><h2 id="conditions-title">あなたの開業条件</h2>
+<p>個人事業または株式会社・合同会社の新規開業用です。はじめは「瀬戸市でカフェを開く」例が入っています。</p>
+<form id="form"><select id="region" hidden aria-hidden="true" tabindex="-1" name="region"><option value="seto">愛知県 瀬戸市</option><option value="tsushima">愛知県 津島市</option><option value="kasugai">愛知県 春日井市</option><option value="ama">愛知県 あま市</option><option value="aichi">愛知県 その他の市町村</option><option value="other">愛知県以外</option></select>
+<fieldset id="location-picker" hidden>
+<legend>事業所の所在地</legend><p class="loc-small">全国47都道府県から選べます。自治体ごとの手続きは、公式資料で確認できた地域のみ詳しく表示します。</p>
+<div class="loc-fields"><label for="loc-pref">都道府県<select id="loc-pref"></select></label><label for="loc-city">市区町村<select id="loc-city"></select></label></div>
+<div class="loc-search"><label for="loc-query">市区町村名・読みがなで検索<input id="loc-query" type="search" placeholder="例：千代田区、せと、東京都 府中" autocomplete="off" aria-describedby="loc-count"></label><p id="loc-count" class="loc-small" role="status"></p><div id="loc-matches"></div></div>
+<details id="loc-map-panel"><summary>国土地理院の地図から選ぶ</summary>
+<p class="loc-small">地図を動かしたり、マウスホイールで拡大・縮小したりして、事業所がある場所を選んでください。地図で選んだ地点の座標は、国土地理院への照会に使います。</p><div id="loc-map" aria-label="国土地理院の地図から選ぶ"></div><p id="loc-tile-warning" class="loc-small" hidden>一部の地図を表示できません。一覧・検索からも選べます。</p><p id="loc-map-status" role="status"></p>
+<div class="loc-map-actions"><button id="loc-map-center" type="button" disabled>地図の中心を調べる</button><button id="loc-map-confirm" type="button" disabled>この地域を選ぶ</button></div>
+<p class="loc-small"><a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">地図の出典：国土地理院</a></p></details>
+<p id="loc-status" role="status"></p><p class="loc-small"><a href="https://www.soumu.go.jp/main_content/000925835.xlsx" target="_blank" rel="noopener noreferrer">市区町村名の出典：総務省・全国地方公共団体コード（加工）</a></p>
+</fieldset>
+<div id="industry-search" class="industry-search" hidden><label for="industry-query">業種名・読みがなで検索</label><input id="industry-query" type="search" autocomplete="off" placeholder="例：こぶつ、お酒を売る、美容室" aria-describedby="industry-status"><p id="industry-status" role="status"></p><div id="industry-matches" class="industry-matches"></div><p>具体的な営業形態は下の一覧からも選べます。<a href="permits.html">許認可一覧を見る</a>。<a href="https://www.e-stat.go.jp/classifications/terms/10?revision=04" target="_blank" rel="noopener noreferrer">日本標準産業分類（e-Stat）</a>での一致は、許可が不要という意味ではありません。</p></div>
+<div class="fields">
+<label>業種<select id="industry" name="industry"><option value="cafe">カフェ・飲食店（店内調理・提供）</option><option value="construction">建設・工事請負</option><option value="other">その他・未定</option></select></label>
+<label>事業形態<select id="form-type" name="formType"><option value="individual">個人事業</option><option value="kk">株式会社</option><option value="gk">合同会社</option></select></label><label>開業日・予定日<input type="date" id="start" name="start" value="2026-12-01" required min="2025-01-01" max="2027-12-31" aria-describedby="date-note"></label>
+</div><p id="date-note" class="subtle">日付計算の対象は2025年～2027年の開業です。既に開業している場合は、実際に事業を開始した日を入れてください。</p>
+<div class="fields conditional" id="income-fields"><label>個人の活動区分<select id="income-kind"><option value="business">継続して事業を行う予定</option><option value="unclear">単発・副業など、事業か迷っている</option><option value="misc">雑所得のみ（区分を確認済み）</option></select></label><p class="subtle">売上額だけでは開業届の要否は決まりません。</p></div>
+<div class="fields conditional" id="corp-fields" hidden><label>設立登記の予定日（任意）<input type="date" id="incorporated" min="2025-01-01" max="2027-12-31"></label><label>第1期の決算予定日（任意）<input type="date" id="year-end" min="2025-01-01" max="2028-12-31"></label><p class="subtle">営業開始日と設立登記・決算の日は別に扱います。未入力なら提出期限のルールだけを表示します。</p></div>
+<div class="fields conditional" id="staff-fields" hidden><label>最初の雇入れ時の週所定労働時間<select id="hours"><option value="unknown">未定</option><option value="low">20時間未満</option><option value="high">20時間以上</option></select></label><label>31日以上雇う見込み<select id="days"><option value="unknown">未定</option><option value="yes">ある</option><option value="no">ない</option></select></label><p class="subtle">複数人を雇う場合は、従業員ごとに判定してください。</p></div>
+<div class="choices"><label><input type="checkbox" id="blue" name="blue" checked> 最初の申告から青色申告を希望</label><label><input type="checkbox" id="staff" name="staff"> 従業員を雇う予定がある</label><label><input type="checkbox" id="invoice" name="invoice"> インボイス登録を検討する</label><label><input type="checkbox" id="aid" name="aid" checked> 創業支援・補助金・融資も見る</label></div>
+<aside class="use-notice" aria-label="ご利用前に・免責"><strong>ご利用前に｜検索・判定結果は参考情報です</strong><p>申請・届出の前に、正式な手続きと最新の様式・期限を、必ず提出先でご確認ください。表示だけで手続きの要否を判断しないでください。運営者に責任のない損害について、運営者は責任を負いません。 <a href="terms.html#disclaimer">利用規約・免責を読む</a></p></aside>
+<div class="actions"><button class="primary" type="submit">この条件で一覧を作る</button><button type="button" id="sample" class="secondary">瀬戸のカフェ例に戻す</button></div></form>
+</section>
+<aside class="city-route show-screen" aria-label="手続きの順番の概要"><div><span class="city-step">02</span><strong>進める順番</strong><a href="#results">チェックリストへ <span aria-hidden="true">↓</span></a></div><ul><li>開業前</li><li>開業直後</li><li>雇用・税務</li><li>最初の申告</li></ul></aside>
+</div></div>
+<section class="results" id="results" aria-labelledby="results-title">
+<div class="results-head"><div><p class="eyebrow">02　進める順番</p><h2 id="results-title">開業準備のチェックリスト</h2><p id="summary"></p></div><button type="button" class="secondary" id="print">印刷・PDF保存</button></div>
+<div id="coverage" class="callout"></div>
+<div id="timing" class="timing" hidden></div>
+<div id="status" role="status" class="progress"></div>
+<div id="timeline"></div>
+<p class="subtle show-screen">チェックはこのブラウザーだけに保存します。申請・届出の送信や代行はしません。</p>
+</section>
+<section class="updates show-screen" id="updates" aria-labelledby="updates-title">
+<p class="eyebrow">変更前と変更後</p><h2 id="updates-title">制度の変更・新着</h2>
+<article><h3>税務署への個人事業の開業届</h3><p class="updates-tag">施行済み｜2026年1月1日以後に開業した個人事業者</p><dl><div><dt>変更前</dt><dd>2025年12月31日までの開業：原則、事業開始の日から1か月以内。</dd></div><div><dt>変更後</dt><dd>2026年1月1日以後の開業：開業した年分の所得税の確定申告期限まで。</dd></div></dl><p>県税の事業開始申告、青色申告承認申請、補助金の提出条件・期限は別です。</p><p><a href="https://www.nta.go.jp/publication/pamph/koho/kurashi/pdf/000.pdf" target="_blank" rel="noopener noreferrer">国税庁：変更の適用日</a> ／ <a href="https://www.nta.go.jp/taxes/tetsuzuki/shinsei/annai/shinkoku/annai/04.htm" target="_blank" rel="noopener noreferrer">国税庁：現行の提出時期・様式</a></p></article>
+<article><h3>e-Tax：開業関係5手続きの統合様式</h3><p class="updates-tag">2027年1月4日（月）受付開始予定｜個人事業者等</p><dl><div><dt>提供前</dt><dd>各手続きの提出期限と、現行の提出方法を公式案内で確認。</dd></div><div><dt>提供後の予定</dt><dd>開業届、青色申告承認申請、青色事業専従者給与の届出、給与支払事務所等の開設届、源泉所得税の納期の特例の承認申請の5手続きから、必要なものだけ選んで提出できる予定です。受付開始は未確認です。</dd></div></dl><p>提出方法の変更で、各手続きの期限は変わりません。期限が先に来るものは、受付開始を待たず現行の方法で提出してください。アプリから提出はしません。</p><p><a href="https://www.e-tax.nta.go.jp/topics/2026/topics_20261020.htm" target="_blank" rel="noopener noreferrer">e-Tax：対象の5手続き</a> ／ <a href="https://www.e-tax.nta.go.jp/topics/2026/topics_20261125_shiyo.htm" target="_blank" rel="noopener noreferrer">e-Tax：受付開始予定日の公表</a></p></article>
+<p class="subtle">公式資料確認日：2026年11月25日（日本時間）。変更の予告と施行済みのルールを区別します。</p>
+</section>
+<section class="sources"><h2>使う前に</h2><p>公式資料の確認日：2026年11月25日（日本時間）。これは一般的な準備の案内です。事業承継、既存事業の法人成り、移転、深夜の酒類提供や酒類販売などは個別の確認が必要です。税務上の事業開始日と、店舗の使用開始日・最初の雇入れ日は一致しないことがあります。</p><p>提出期限が迫っている場合は、各窓口の最新の開庁日・受付時間と必要書類を直接お確かめください。</p></section>
+</main>
+<footer class="frame footer">創業準備ノート · 個人事業・新設法人向け ベータ版<small class="operator-credit">© <span data-copyright-range>2026</span> <a href="https://kosaka.main.jp/" target="_blank" rel="noopener noreferrer">有限会社起業経営研究所</a></small></footer>
+<noscript>このチェックリストの計算にはJavaScriptが必要です。</noscript>
+</body></html>

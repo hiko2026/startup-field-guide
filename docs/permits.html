@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>許認可一覧｜創業準備ノート</title>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="forms.css">
+<script src="industry-data.js?v=17" defer></script><script src="industry-rules.js?v=17" defer></script><script src="permits.js?v=15" defer></script>
+<link rel="icon" href="assets/startup-checklist-logo.svg" type="image/svg+xml"><link rel="stylesheet" href="city-theme.css">
+<script src="operator.js" defer></script>
+</head>
+<body class="city-theme">
+<a class="sf-skip" href="#forms-main">本文へ移動</a>
+<header class="city-bar show-screen"><div class="frame city-bar-inner">
+<a class="city-brand" href="./" aria-label="創業準備ノート ホーム"><img src="assets/startup-checklist-logo.svg" width="40" height="40" alt=""><span><strong>創業準備ノート</strong><small>STARTUP FIELD GUIDE</small></span></a>
+<nav class="site-menu show-screen" aria-label="メインメニュー">
+<a href="index.html#conditions"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 6-5 6 5v6H2zM6 14v-4h4v4"/></svg>開業の手順</a>
+<a href="forms.html"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2h6l3 3v9H4zM10 2v4h3M6 9h5m-5 2h5"/></svg>公式様式集</a>
+<a href="references.html">参考資料</a>
+<a href="updates.html"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4v4l2 2"/></svg>更新履歴</a>
+<a href="guide.html">使い方</a>
+<a href="terms.html">利用規約</a>
+</nav><nav class="city-language show-screen" aria-label="表示言語"><span aria-current="true">日本語</span><a href="permits-en.html" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main class="sf-wrap" id="forms-main">
+<section class="sf-hero"><p class="sf-eyebrow">開業前に確認する手続き</p><h1>許認可一覧</h1><p>営業形態ごとに、許可・届出・登録・資格などを探せます。許認可が一律に必要とは限らない業種も、何を確認するかを載せています。</p><p class="sf-scope">一覧は主な営業形態の案内で、日本標準産業分類の全コードを個別に判定するものではありません。契約・申請の前に、必ず提出先で最新の要件をご確認ください。</p>
+<p><a href="./#industry-search">業種を選んで開業チェックリストを作る</a></p></section>
+<section class="sf-panel"><form id="permit-filter" role="search"><div class="sf-filter-grid"><label class="sf-query">業種・手続き名<input type="search" id="permit-query" autocomplete="off" placeholder="例：バー、保育、産廃、宅建"></label><label>分野<select id="permit-category"><option value="">すべて</option></select></label></div></form></section>
+<section class="sf-results"><h2>業種別の案内</h2><p id="permit-count" role="status"></p><div class="sf-cards" id="permit-cards"></div></section></main>
+<footer class="sf-wrap sf-footer"><a href="./">開業の手順に戻る</a><a href="#forms-main">ページ先頭へ</a><small class="operator-credit">© <span data-copyright-range>2026</span> <a href="https://kosaka.main.jp/" target="_blank" rel="noopener noreferrer">有限会社起業経営研究所</a></small></footer>
+</body>
+</html>

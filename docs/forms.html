@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>様式データ集｜創業手続ガイド</title>
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="forms.css">
+<script src="forms.js?v=16" defer></script>
+<link rel="icon" href="assets/startup-checklist-logo.svg" type="image/svg+xml"><link rel="stylesheet" href="city-theme.css">
+<script src="operator.js" defer></script>
+</head>
+<body class="city-theme">
+<a class="sf-skip" href="#forms-main">本文へ移動</a>
+<header class="city-bar show-screen"><div class="frame city-bar-inner">
+<a class="city-brand" href="./" aria-label="創業準備ノート ホーム"><img src="assets/startup-checklist-logo.svg" width="40" height="40" alt=""><span><strong>創業準備ノート</strong><small>STARTUP FIELD GUIDE</small></span></a>
+<nav class="site-menu show-screen" aria-label="メインメニュー">
+<a href="index.html#conditions"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 6-5 6 5v6H2zM6 14v-4h4v4"/></svg>開業の手順</a>
+<a href="forms.html" aria-current="page"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2h6l3 3v9H4zM10 2v4h3M6 9h5m-5 2h5"/></svg>公式様式集</a>
+<a href="references.html">参考資料</a>
+<a href="updates.html"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 4v4l2 2"/></svg>更新履歴</a>
+<a href="guide.html">使い方</a>
+<a href="terms.html">利用規約</a>
+</nav><nav class="city-language show-screen" aria-label="表示言語"><span aria-current="true">日本語</span><a href="en/#forms" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main class="sf-wrap" id="forms-main">
+<section class="sf-hero" aria-labelledby="forms-title">
+ <p class="sf-eyebrow">創業に使う、国・自治体の書類</p>
+ <h1 id="forms-title">様式データ集</h1>
+ <p>手続き名、発行元、業種から、提出用の様式や公式案内を探せます。<a href="permits.html">許認可・届出を業種から探す</a></p>
+ <p class="sf-scope"><strong>収録範囲：</strong>国の一部手続きと、愛知県・瀬戸市・津島市・春日井市・あま市・名古屋市の一部の様式。全国の自治体を網羅するものではありません。</p>
+</section>
+<section class="sf-panel" aria-labelledby="forms-filter-title">
+ <h2 id="forms-filter-title">条件から探す</h2>
+ <form id="forms-filter" role="search" aria-label="公式様式の絞り込み">
+  <div class="sf-filter-grid">
+   <label class="sf-query">キーワード<input id="forms-query" type="search" autocomplete="off" maxlength="100" placeholder="例：開業届、法人設立、建設業、雇用保険"></label>
+   <label>発行元の区分<select id="forms-level"><option value="">すべて</option><option value="national">国</option><option value="pref">都道府県</option><option value="city">市町村</option></select></label>
+   <label>地域<select id="forms-region"><option value="">すべて</option><option value="aichi">愛知県と収録市</option><option value="seto">瀬戸市</option><option value="tsushima">津島市</option><option value="kasugai">春日井市</option><option value="ama">あま市</option><option value="nagoya">名古屋市</option></select></label>
+   <label>手続き<select id="forms-topic"><option value="">すべて</option><option value="start">個人の開業</option><option value="corporate">法人設立・異動</option><option value="permit">許認可</option><option value="employment">雇用・労働</option><option value="grant">創業補助金</option><option value="support">創業支援・証明書</option></select></label>
+   <label>業種<select id="forms-industry"><option value="">すべて</option><option value="construction">建設業</option><option value="food">飲食・食品</option></select></label>
+  </div>
+<aside class="use-notice" aria-label="ご利用前に・免責"><strong>ご利用前に｜検索・判定結果は参考情報です</strong><p>申請・届出の前に、正式な手続きと最新の様式・期限を、必ず提出先でご確認ください。表示だけで手続きの要否を判断しないでください。運営者に責任のない損害について、運営者は責任を負いません。 <a href="terms.html#disclaimer">利用規約・免責を読む</a></p></aside>
+  <div class="sf-actions"><button type="submit" class="sf-button sf-primary">絞り込む</button><button type="reset" class="sf-button">条件をリセット</button><a href="#forms-map">地図から探す</a></div>
+ </form>
+ <p class="sf-note">地域を選ぶと、その地域の自治体資料に絞ります。国の様式を探すときは地域を「すべて」に戻してください。業種で絞った場合も、各業種に共通する開業・税・雇用の様式を含みます。</p>
+</section>
+<details class="sf-panel sf-map-section" id="forms-map">
+ <summary>地図から探す：収録済みの5市</summary>
+ <p class="sf-note">マウスホイールで拡大・縮小できます。地図の市名を押すと、その市が発行する様式に絞ります。位置は各市の中心付近の目安です。窓口や行政区域を示していません。</p>
+ <div class="sf-map" id="forms-map-view" tabindex="0" role="group" aria-label="愛知県西部・中部の収録5市">
+  <div id="forms-map-tiles" class="sf-map-tiles" aria-hidden="true"></div>
+  <div id="forms-map-markers" class="sf-map-markers"></div>
+ </div>
+ <p class="sf-note" id="forms-map-status" aria-live="polite"></p>
+ <div class="sf-map-areas" aria-label="一覧で地域を選ぶ">
+  <button type="button" class="sf-button" data-area="seto">瀬戸市の様式</button>
+  <button type="button" class="sf-button" data-area="tsushima">津島市の様式</button>
+  <button type="button" class="sf-button" data-area="kasugai">春日井市の様式</button>
+  <button type="button" class="sf-button" data-area="ama">あま市の様式</button>
+  <button type="button" class="sf-button" data-area="nagoya">名古屋市の様式</button>
+ </div>
+ <p class="sf-note">背景地図：<a href="https://maps.gsi.go.jp/development/ichiran.html" target="_blank" rel="noopener noreferrer">国土地理院「標準地図（地理院タイル）」</a>。背景地図の取得に失敗しても、市名や上の検索欄から探せます。</p>
+</details>
+<section class="sf-results" aria-labelledby="forms-findings">
+ <div class="sf-result-title"><h2 id="forms-findings" tabindex="-1">収録した様式</h2><p id="forms-info" aria-live="polite">読み込み中</p></div>
+ <div id="forms-cards" class="sf-cards"></div>
+ <noscript><p>絞り込みの表示にはJavaScriptが必要です。<a href="https://www.nta.go.jp/taxes/tetsuzuki/shinsei/index.htm" target="_blank" rel="noopener noreferrer">国税庁の税務手続</a>や、<a href="https://www.pref.aichi.jp/soshiki/zeimu/0000035477.html" target="_blank" rel="noopener noreferrer">愛知県の税務様式</a>から直接探せます。</p></noscript>
+</section>
+<aside class="sf-panel sf-caution" aria-labelledby="forms-caution">
+ <h2 id="forms-caution">使う前に確認すること</h2>
+ <p>「公式様式PDF」は公式サイトにあるファイルへ、「公式案内」や「公式一覧」は配布ページへ移動します。手続きの要否、所管、提出方法、使用する版は、必ず提出先の最新案内で確認してください。</p>
+ <p>ここでは申請・送信・個人情報の入力は行いません。キーワードはこのページ内の収録データを絞り込むためだけに用います。</p>
+</aside>
+</main>
+<footer class="sf-wrap sf-footer"><a href="./">創業手続ガイドに戻る</a><a href="#forms-main">ページ先頭へ</a><small class="operator-credit">© <span data-copyright-range>2026</span> <a href="https://kosaka.main.jp/" target="_blank" rel="noopener noreferrer">有限会社起業経営研究所</a></small></footer>
+</body>
+</html>
